@@ -18,3 +18,4 @@ The first version was built on 24 and 25 November 2026. The code history in this
 - Added growth, weekend and festive patterns, plus one planted problem in December to find
 - Split the chart library into its own file, which clears the build's size warning
 - Added tests for the metric and attribution maths, and a method document
+- Named the project WhyDelta, after the question it answers

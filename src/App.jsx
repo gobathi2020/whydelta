@@ -45,7 +45,7 @@ function Shell() {
   return (
     <div className="app">
       <nav className="sidebar">
-        <div className="brand">CRM Performance<small title="Synthetic data. Not affiliated with Flipkart.">Unofficial Flipkart demo</small></div>
+        <div className="brand">WhyDelta<small title="Synthetic data. Not affiliated with Flipkart.">Unofficial Flipkart demo</small></div>
         {TABS.map((t) => (
           <button key={t.id} className={`nav-btn ${tab === t.id ? 'active' : ''}`} onClick={() => setTab(t.id)}>
             <t.icon size={16} /> {t.label}
